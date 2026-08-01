@@ -1,0 +1,710 @@
+[
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_universo.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\universo.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade3licao3.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade3licao3.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_mapeartea.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_mapeartea.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_gato.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\gato.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade5licao5ex2.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade5licao5ex2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_carro.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\carro.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade1_licao1_ex4_3.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade1_licao1_ex4_3.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_bg_dot_verde.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\bg_dot_verde.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade5licao5ex3_2.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade5licao5ex3_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_maca.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\maca.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_bg_degrade.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\bg_degrade.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_recuperasenha.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_recuperasenha.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_elefante.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\elefante.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_novasenha.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_novasenha.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade5licao5ex5_2.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade5licao5ex5_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade5licao5ex4_2.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade5licao5ex4_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_chuva.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\chuva.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_inserircodigo.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_inserircodigo.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade3licao3ex2.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade3licao3ex2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_pulo52.gif.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\pulo52.gif"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/drawable_parque.png.flat",
+        "source": "com.univap.lume.app-main-51:/drawable/parque.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_trabalho.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\trabalho.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_cafe.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\cafe.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade2_1.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade2_1.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_agua.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\agua.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade1licao1ex2.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade1licao1ex2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_avatar42.jpg.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\avatar42.jpg"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_onibus.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\onibus.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade5licao5ex3.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade5licao5ex3.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_bg_card_rounded.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\bg_card_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_mercado.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\mercado.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_cama.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\cama.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/layout_activity_unidade5licao5ex10.xml.flat",
+        "source": "com.univap.lume.app-main-51:/layout/activity_unidade5licao5ex10.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_flores.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\flores.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade4licao4.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade4licao4.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_preco.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\preco.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_batata.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\batata.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_user.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\user.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade1licao1ex3.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade1licao1ex3.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade3licao3ex3.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade3licao3ex3.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_lume_fundobranco.jpg.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\lume_fundobranco.jpg"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_educacao.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\educacao.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade2.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_casa.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\casa.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_natureza.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\natureza.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_menino.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\menino.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_estacionamento.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\estacionamento.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_avatar32.jpg.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\avatar32.jpg"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_mesa.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\mesa.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_mae.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\mae.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade3licao3ex1_2.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade3licao3ex1_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade3licao3ex2_2.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade3licao3ex2_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_geladeira.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\geladeira.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_fogo.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\fogo.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_tecnologia.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\tecnologia.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade3licao3ex4_2.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade3licao3ex4_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\raw_audio3.mp3.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\raw\\audio3.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_janela.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\janela.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_licoes5.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_licoes5.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/drawable_professora.png.flat",
+        "source": "com.univap.lume.app-main-51:/drawable/professora.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\anim_pop_in.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\anim\\pop_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_brincadeira.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\brincadeira.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade5licao5ex5.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade5licao5ex5.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_heroismo.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\heroismo.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade5licao5.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade5licao5.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade3licao3ex5.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade3licao3ex5.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/layout_activity_unidade5licao5ex6_4.xml.flat",
+        "source": "com.univap.lume.app-main-51:/layout/activity_unidade5licao5ex6_4.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_avatar12.jpg.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\avatar12.jpg"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/layout_activity_unidade5licao5ex7.xml.flat",
+        "source": "com.univap.lume.app-main-51:/layout/activity_unidade5licao5ex7.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_to_do_list.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\to_do_list.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_notes.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\notes.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_sopa.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\sopa.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_logo_lume.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\logo_lume.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_bg_circle_lilas.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\bg_circle_lilas.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/layout_activity_unidade5licao5ex10_2.xml.flat",
+        "source": "com.univap.lume.app-main-51:/layout/activity_unidade5licao5ex10_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_acordamento.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\acordamento.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade1licao1ex4_4.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade1licao1ex4_4.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_bg_progress_verde.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\bg_progress_verde.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_img_stop.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\img_stop.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_play.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\play.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_presentear.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\presentear.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/layout_activity_unidade5licao5ex6_3.xml.flat",
+        "source": "com.univap.lume.app-main-51:/layout/activity_unidade5licao5ex6_3.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_licoes4.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_licoes4.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_licoes.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_licoes.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_banco.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\banco.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_animado.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\animado.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade4licao4ex2.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade4licao4ex2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_arroz.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\arroz.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_remedio.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\remedio.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_stoplicoesabout.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_stoplicoesabout.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_vovo.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\vovo.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_avatar52.jpg.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\avatar52.jpg"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\raw_audio1.mp3.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\raw\\audio1.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_chave.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\chave.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/layout_activity_unidade5licao5ex8.xml.flat",
+        "source": "com.univap.lume.app-main-51:/layout/activity_unidade5licao5ex8.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_avatar22.jpg.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\avatar22.jpg"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_palhaco.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\palhaco.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_bg_dot_verde_outline.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\bg_dot_verde_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_leite.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\leite.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_livro.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\livro.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_parabens.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_parabens.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_suco.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\suco.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_borboleta.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\borboleta.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_brain.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\brain.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_felicidade.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\felicidade.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade1licao1ex4_2.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade1licao1ex4_2.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/layout_activity_unidade5licao5ex6_2.xml.flat",
+        "source": "com.univap.lume.app-main-51:/layout/activity_unidade5licao5ex6_2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_sapo.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\sapo.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_img_about.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\img_about.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_pulo62.gif.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\pulo62.gif"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_rua.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\rua.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_dia.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\dia.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\raw_audio2.mp3.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\raw\\audio2.mp3"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_licoes3.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_licoes3.xml"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/drawable_despertador.png.flat",
+        "source": "com.univap.lume.app-main-51:/drawable/despertador.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/layout_activity_unidade5licao5ex9.xml.flat",
+        "source": "com.univap.lume.app-main-51:/layout/activity_unidade5licao5ex9.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade4licao4ex3.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade4licao4ex3.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade3licao3ex4.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade3licao3ex4.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_testesensorial.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_testesensorial.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_avatar62.jpg.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\avatar62.jpg"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade1licao1ex4.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade1licao1ex4.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_avatar.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_noite.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\noite.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_utilidade.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\utilidade.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/layout_activity_unidade5licao5ex6.xml.flat",
+        "source": "com.univap.lume.app-main-51:/layout/activity_unidade5licao5ex6.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_aboutlicoes.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_aboutlicoes.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_sacola.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\sacola.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_pulo42.gif.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\pulo42.gif"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_caneta.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\caneta.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_panela.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\panela.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/layout_activity_unidade5licao5ex10_3.xml.flat",
+        "source": "com.univap.lume.app-main-51:/layout/activity_unidade5licao5ex10_3.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_cachorro.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\cachorro.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade5licao5ex4.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade5licao5ex4.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_lua.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\lua.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_img_star.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\img_star.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_criancas.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\criancas.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_pulo12.gif.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\pulo12.gif"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_bg_motivacional.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\bg_motivacional.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_chocolate.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\chocolate.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_escola.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\escola.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_comida.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\comida.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_aniversariante.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\aniversariante.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_banana.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\banana.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_pai.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\pai.png"
+    },
+    {
+        "merged": "com.univap.lume.app-debug-49:/drawable_familia.png.flat",
+        "source": "com.univap.lume.app-main-51:/drawable/familia.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_pulo22.gif.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\pulo22.gif"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_bananeira.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\bananeira.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\layout_activity_unidade1licao1ex1.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\layout\\activity_unidade1licao1ex1.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_bg_dot_cinza.xml.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\bg_dot_cinza.xml"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_pao.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\pao.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_sol.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\sol.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_telefone.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\telefone.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_bolo.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\bolo.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_dinheiro.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\dinheiro.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_roupa.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\roupa.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_passarinho.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\passarinho.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_porta.png.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\porta.png"
+    },
+    {
+        "merged": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-debug-49:\\drawable_pulo32.gif.flat",
+        "source": "C:\\Users\\Pedro\\.gradle\\daemon\\9.2.1\\com.univap.lume.app-main-51:\\drawable\\pulo32.gif"
+    }
+]

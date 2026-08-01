@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E7E0E0">
+
+    <Button
+        android:id="@+id/btn_aboutlicoes"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:backgroundTint="@color/lume_verde"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        app:cornerRadius="32dp"
+        app:icon="@drawable/img_about"
+        app:iconGravity="end"
+        app:iconSize="32dp"
+        app:iconTint="@color/lume_texto"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_margin="16dp" />
+
+    <Button
+        android:id="@+id/btn_stoplicoes"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:backgroundTint="@color/lume_rosa"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        app:cornerRadius="32dp"
+        app:icon="@drawable/img_stop"
+        app:iconGravity="end"
+        app:iconSize="32dp"
+        app:iconTint="@color/lume_texto"
+        app:layout_constraintStart_toEndOf="@id/btn_aboutlicoes"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="12dp" />
+
+    <TextView
+        android:id="@+id/txt_mensagem9"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Essa é a Unidade 1: Sons e Letras, composta por 3 lições sobre as vogais!"
+        android:textAlignment="center"
+        android:textColor="@color/lume_texto"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="100dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txt_mensagem10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lições concluídas: 0/3"
+        android:textColor="@color/lume_texto"
+        android:textSize="16sp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txt_mensagem9" />
+
+    <Button
+        android:id="@+id/btn_U1L1"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:backgroundTint="@color/lume_azul"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        app:cornerRadius="40dp"
+        app:icon="@drawable/img_star"
+        app:iconGravity="end"
+        app:iconSize="32dp"
+        app:iconTint="@color/lume_texto"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txt_mensagem10"
+        android:layout_marginTop="40dp" />
+
+    <Button
+        android:id="@+id/btn_U1L2"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:backgroundTint="@color/lume_lilas"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        app:cornerRadius="40dp"
+        app:icon="@drawable/img_star"
+        app:iconGravity="end"
+        app:iconSize="32dp"
+        app:iconTint="@color/lume_texto"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.22"
+        app:layout_constraintTop_toBottomOf="@id/btn_U1L1"
+        android:layout_marginTop="32dp" />
+
+    <Button
+        android:id="@+id/btn_U1L4"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:backgroundTint="@color/lume_rosa"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        app:cornerRadius="40dp"
+        app:icon="@drawable/img_star"
+        app:iconGravity="end"
+        app:iconSize="32dp"
+        app:iconTint="@color/lume_texto"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.72"
+        app:layout_constraintTop_toBottomOf="@id/btn_U1L2"
+        android:layout_marginTop="32dp" />
+
+    <Button
+        android:id="@+id/btn_proximaUnidade1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/lume_verde"
+        android:text="Próxima unidade →"
+        android:textColor="@color/lume_texto"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:cornerRadius="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginBottom="24dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

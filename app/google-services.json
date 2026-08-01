@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "252050186861",
+    "firebase_url": "https://tccbd-22a00-default-rtdb.firebaseio.com",
+    "project_id": "tccbd-22a00",
+    "storage_bucket": "tccbd-22a00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252050186861:android:3fc981ef6782d14d899564",
+        "android_client_info": {
+          "package_name": "com.univap.lume"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCt_evcI0Ymm7r7fN5jSy0IC5Pg4IClGAk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

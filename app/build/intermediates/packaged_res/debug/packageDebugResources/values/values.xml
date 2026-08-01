@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lume_amarelo">#FFF3B0</color>
+    <color name="lume_azul">#AED6F1</color>
+    <color name="lume_branco_card">#F5F0FF</color>
+    <color name="lume_lilas">#C9B8F5</color>
+    <color name="lume_rosa">#FFB3C6</color>
+    <color name="lume_texto">#5A4FCF</color>
+    <color name="lume_verde">#B5EAD7</color>
+    <string name="app_name">Lume</string>
+    <string name="bem_vindo">Bem-vindo</string>
+    <string name="confirmar_senha">Confirmar senha</string>
+    <string name="criar_conta">Criar conta</string>
+    <string name="firebase_database_url" translatable="false">https://tccbd-22a00-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">252050186861</string>
+    <string name="google_api_key" translatable="false">AIzaSyCt_evcI0Ymm7r7fN5jSy0IC5Pg4IClGAk</string>
+    <string name="google_app_id" translatable="false">1:252050186861:android:3fc981ef6782d14d899564</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCt_evcI0Ymm7r7fN5jSy0IC5Pg4IClGAk</string>
+    <string name="google_storage_bucket" translatable="false">tccbd-22a00.firebasestorage.app</string>
+    <string name="hint_email">Email</string>
+    <string name="ir_login">Já tem uma conta? Faça Login</string>
+    <string name="logo_desc">Logo</string>
+    <string name="nome_usuario">Nome</string>
+    <string name="project_id" translatable="false">tccbd-22a00</string>
+    <string name="senha">Senha</string>
+    <style name="Base.Theme.Lume" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#4A90E2</item>
+    </style>
+    <style name="CircleImage">
+        <item name="cornerSize">50%</item>
+    </style>
+    <style name="Theme.Lume" parent="Base.Theme.Lume"/>
+</resources>
